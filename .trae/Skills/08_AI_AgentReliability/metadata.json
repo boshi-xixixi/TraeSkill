@@ -1,0 +1,15 @@
+{
+  "name": "Agent 可靠性工程",
+  "version": "1.0.0",
+  "description": "让 AI agent 可靠地操作真实界面：效果证据分级、快照语义引用、敏感操作闸门、并发会话隔离",
+  "category": "ai",
+  "dependencies": [],
+  "related_skills": [
+    "04_Tester_BrowserAutomation",
+    "07_Security_Specialist",
+    "05_Backend_MCPBuilder"
+  ],
+  "last_updated": "2026-12-08",
+  "author": "lishibo",
+  "tags": ["agent", "reliability", "browser-automation", "evidence", "security", "mcp"]
+}

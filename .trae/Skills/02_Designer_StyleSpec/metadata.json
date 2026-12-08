@@ -1,0 +1,16 @@
+{
+  "name": "风格规格化",
+  "version": "1.0.0",
+  "description": "把设计风格从形容词描述改写成 AI 可执行的数值规格：规则清单、色板面积占比、版式参数、三份提示词",
+  "category": "design",
+  "dependencies": [],
+  "related_skills": [
+    "02_Designer_UIUXIntelligence",
+    "02_Designer_DesignSystem",
+    "02_Designer_FrontendImplementation",
+    "13_UIUX_Router"
+  ],
+  "last_updated": "2026-12-08",
+  "author": "lishibo",
+  "tags": ["design", "style", "spec", "prompt", "frontend", "ai"]
+}

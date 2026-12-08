@@ -4,7 +4,7 @@
 
 > **📌 维护说明**: 本文档基于各 Skill 的 `metadata.json` 与 SKILL.md 中的 `dependencies`、`related_skills` 字段手工维护；结构一致性可用 `python scripts/validate_skills.py` 校验。
 >
-> **🕐 更新时间**: 2026-11-21
+> **🕐 更新时间**: 2026-12-08
 
 ---
 
@@ -29,6 +29,7 @@ graph TD
         UIUX[02_Designer_UIUXIntelligence]
         WEB[02_Designer_WebGuidelines]
         MOTION[02_Designer_Motion]
+        SPEC[02_Designer_StyleSpec]
     end
 
     subgraph "03 开发层"
@@ -62,6 +63,7 @@ graph TD
     subgraph "07-09 专业层"
         SEC[07_Security_Specialist]
         AI[08_AI_Engineer]
+        REL[08_AI_AgentReliability]
         OPS[09_Operations_Growth]
     end
 
@@ -99,6 +101,9 @@ graph TD
     FRONT --> UIUX
     FRONT --> WEB
 
+    SPEC --> UIUX
+    SPEC --> FRONT
+
     ARTIFACTS --> UIUX
     ARTIFACTS --> REACT
 
@@ -110,6 +115,10 @@ graph TD
 
     AI --> PYTHON
     AI --> DB
+
+    REL --> BROWSER
+    REL --> SEC
+    REL --> MCP
 
     FW_GRAPH --> AI
     ARCH_DIAGRAM --> FW_GRAPH
@@ -181,6 +190,7 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 | [02_Designer_FrontendImplementation](02_Designer_FrontendImplementation/SKILL.md) | 1.0.0 | UIUX, WEB | TEAM |
 | [02_Designer_WebGuidelines](02_Designer_WebGuidelines/SKILL.md) | 1.0.0 | - | FRONT, TEAM |
 | [02_Designer_Motion](02_Designer_Motion/SKILL.md) | 1.0.0 | UIUX, FRONT | FRONT, REACT, TEAM |
+| [02_Designer_StyleSpec](02_Designer_StyleSpec/SKILL.md) | 1.0.0 | UIUX, FRONT | - |
 | [03_Mobile_Flutter](03_Mobile_Flutter/SKILL.md) | 1.0.0 | FLUTTER_CN, UIUX | META, TEAM |
 | [03_Mobile_FlutterChinaDeploy](03_Mobile_FlutterChinaDeploy/SKILL.md) | 1.0.0 | - | FLUTTER |
 | [03_Developer_ReactBestPractices](03_Developer_ReactBestPractices/SKILL.md) | 1.0.0 | - | ARTIFACTS, TEAM |
@@ -207,6 +217,7 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 | [06_SEO_Technical](06_SEO_Technical/SKILL.md) | 1.0.0 | - | - |
 | [07_Security_Specialist](07_Security_Specialist/SKILL.md) | 1.0.0 | - | 所有 Skill |
 | [08_AI_Engineer](08_AI_Engineer/SKILL.md) | 1.0.0 | PYTHON, DB | META |
+| [08_AI_AgentReliability](08_AI_AgentReliability/SKILL.md) | 1.0.0 | BROWSER, SEC, MCP | - |
 | [09_Operations_Growth](09_Operations_Growth/SKILL.md) | 1.0.0 | - | TEAM |
 | [99_Meta_SkillCreator](99_Meta_SkillCreator/SKILL.md) | 1.0.0 | - | PROJ |
 | [99_Meta_Customization](99_Meta_Customization/SKILL.md) | 1.0.0 | - | - |
@@ -224,8 +235,10 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 | 新项目启动 | META + BRAIN + TECH |
 | 移动端开发 | FLUTTER + FLUTTER_CN + UIUX |
 | 前端开发 | UIUX + FRONT + WEB + REACT |
+| AI 做界面没风格 / 风格规格化 | SPEC + UIUX + FRONT |
 | 后端 API | API + PYTHON/NODE + DB |
 | AI 应用 | AI + PYTHON + DB |
+| Agent 操作界面 / 自动化可靠性 | REL + BROWSER + SEC |
 | 代码审查 | WEB + SEC + BROWSER |
 | 文档处理 | DOCX + EXCEL + PDF |
 | 运营推广 | OPS + DOCX |
@@ -240,15 +253,15 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 |------|------|--------|
 | 00 元调度层 | 2 | Dispatcher, DevTeam |
 | 01 产品架构层 | 3 | Brainstorming, TechStack, GitHubSearch |
-| 02 设计层 | 4 | APIDesign, Frontend, UIUX, WebGuidelines |
+| 02 设计层 | 5 | APIDesign, Frontend, UIUX, WebGuidelines, StyleSpec |
 | 03 开发层 | 4 | Flutter, FlutterCN, React, Artifacts |
 | 04 测试层 | 2 | BrowserAutomation, WebAppTesting |
 | 05 后端运维层 | 7 | Database, Python, Node, MCP, GitOps, GitWorkflow, GiteeWorkflow |
 | 06 办公层 | 3 | Docx, Excel, Pdf |
 | 06 SEO 层 | 4 | Analytics, Content, LinkBuilding, Technical |
-| 07-09 专业层 | 3 | Security, AI, Operations |
+| 07-09 专业层 | 4 | Security, AI, AgentReliability, Operations |
 | 99 元技能层 | 3 | SkillCreator, Customization, ProjectSetup |
-| **总计** | **35** | |
+| **总计** | **37** | |
 
 ---
 
