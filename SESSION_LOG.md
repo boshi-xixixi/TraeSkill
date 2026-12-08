@@ -70,3 +70,23 @@
 
 - ~~2026-12-04 遗留的 44 处改动仍未提交~~ → 已在 1.5.0 单独补录提交（UIUXIntelligence 瘦身、00_Meta_InfoSources/11-15 层级、AGENTS.md、DECISIONS.md、sources.json、docs/）
 - `12_App_ASO_Launch`、`15_Creative_Media_Router` 四段目录名与校验脚本不符，待评估是否调整校验规则或改名
+
+---
+
+## 2026-12-08（第 3 次）
+
+**改动**
+
+- 新增 `16_Media_Captae`（中文包装技能 + 典型任务 reference），并软链到 `~/.trae-cn/skills`
+- `sources.json` 新增 captae：`sol1560/Captae`，commit `8da32cc`，官方 SKILL.md 单文件存于 `~/Documents/SkillSources/captae/`
+- `08_AI_AgentReliability` 升到 1.1.0：错误分类与下一步、策略自由 vs 安全边界、长期记忆写入确认/回滚、工具级授权
+- `DECISIONS.md` watchlist 补录本批 7 个项目：Captae 采用；Clipy 不采用；FreeHand/Girru 观察；Unlimited-SVG 候选；NitroUI 不切换
+
+**当前状态**
+
+- 仓库技能 59 个；Captae App v0.5.0 与 MCP 接入状态见下方待办（安装结果以实际执行为准）
+
+**待办**
+
+- 安装 Captae App 后在 TRAE 注册 `captae` MCP（命令 `/Applications/Captae.app/Contents/MacOS/captae mcp --stdio`），重启客户端验证工具出现
+- 首次转写需在 App 内下载约 480MB 模型

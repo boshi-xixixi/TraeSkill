@@ -1,7 +1,7 @@
 {
   "name": "Agent 可靠性工程",
-  "version": "1.0.0",
-  "description": "让 AI agent 可靠地操作真实界面：效果证据分级、快照语义引用、敏感操作闸门、并发会话隔离",
+  "version": "1.1.0",
+  "description": "让 AI agent 可靠地操作真实界面：效果证据分级、快照语义引用、错误分类与下一步、敏感操作闸门、工具级授权、并发会话隔离",
   "category": "ai",
   "dependencies": [],
   "related_skills": [

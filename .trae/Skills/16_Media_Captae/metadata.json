@@ -1,0 +1,14 @@
+{
+  "name": "Captae 媒体下载",
+  "version": "1.0.0",
+  "description": "本机 Captae 的中文入口：视频/音频下载、字幕转写、按台词搜片段、剪辑转换、素材库检索",
+  "category": "media",
+  "dependencies": [],
+  "related_skills": [
+    "15_Creative_Media_Router",
+    "14_Info_Radar"
+  ],
+  "last_updated": "2026-12-08",
+  "author": "lishibo",
+  "tags": ["media", "download", "subtitle", "transcription", "mcp", "captae"]
+}

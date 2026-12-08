@@ -65,6 +65,7 @@ graph TD
         AI[08_AI_Engineer]
         REL[08_AI_AgentReliability]
         OPS[09_Operations_Growth]
+        MEDIA[16_Media_Captae]
     end
 
     subgraph "99 元技能层"
@@ -217,7 +218,8 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 | [06_SEO_Technical](06_SEO_Technical/SKILL.md) | 1.0.0 | - | - |
 | [07_Security_Specialist](07_Security_Specialist/SKILL.md) | 1.0.0 | - | 所有 Skill |
 | [08_AI_Engineer](08_AI_Engineer/SKILL.md) | 1.0.0 | PYTHON, DB | META |
-| [08_AI_AgentReliability](08_AI_AgentReliability/SKILL.md) | 1.0.0 | BROWSER, SEC, MCP | - |
+| [08_AI_AgentReliability](08_AI_AgentReliability/SKILL.md) | 1.1.0 | BROWSER, SEC, MCP | - |
+| [16_Media_Captae](16_Media_Captae/SKILL.md) | 1.0.0 | - | CREATIVE, RADAR |
 | [09_Operations_Growth](09_Operations_Growth/SKILL.md) | 1.0.0 | - | TEAM |
 | [99_Meta_SkillCreator](99_Meta_SkillCreator/SKILL.md) | 1.0.0 | - | PROJ |
 | [99_Meta_Customization](99_Meta_Customization/SKILL.md) | 1.0.0 | - | - |
@@ -239,6 +241,7 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 | 后端 API | API + PYTHON/NODE + DB |
 | AI 应用 | AI + PYTHON + DB |
 | Agent 操作界面 / 自动化可靠性 | REL + BROWSER + SEC |
+| 下载视频 / 字幕转写 / 搜素材 / 剪辑 | CAPTAE + CREATIVE |
 | 代码审查 | WEB + SEC + BROWSER |
 | 文档处理 | DOCX + EXCEL + PDF |
 | 运营推广 | OPS + DOCX |
@@ -260,8 +263,9 @@ API 需求 → 02_Architect_APIDesign (API 设计)
 | 06 办公层 | 3 | Docx, Excel, Pdf |
 | 06 SEO 层 | 4 | Analytics, Content, LinkBuilding, Technical |
 | 07-09 专业层 | 4 | Security, AI, AgentReliability, Operations |
+| 16 媒体层 | 1 | MediaCaptae |
 | 99 元技能层 | 3 | SkillCreator, Customization, ProjectSetup |
-| **总计** | **37** | |
+| **总计** | **38** | |
 
 ---
 

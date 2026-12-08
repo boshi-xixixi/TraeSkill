@@ -41,6 +41,12 @@
 | `WoYun520/gif-factory` | 待验证 | 表情包、动态海报、片头，与内容运营相关 |
 | `sarpstar/cinecode` | 待验证 | 代码生成视频，依赖较重，看是否需要产品演示片 |
 | `JuneYaooo/rea-video` | 待核实 | 视频逆向拆解，README 未取到 |
+| `sol1560/Captae` | 已采用 | 本地视频下载/字幕检索/剪辑，已建 `16_Media_Captae`，App + MCP 接入；AGPL-3.0，自用无碍，改后分发需开源 |
+| `clipy-recorder/clipy` | 不采用 | 录屏+讲解转成 Agent 可读上下文，理念有价值但当前个人实用性不足；AREC 开放格式（CC0 规范）可留作未来排查 bug 的参考 |
+| `microsoft/FreeHand` | 观察 | 极简 harness（200 词 + 单 bash），强模型有效、弱模型不如传统框架；无沙箱无审批，只借鉴"策略自由、执行侧硬边界"的分层思想，不替换现有工作流 |
+| `Dpro-at/Girru` | 观察 | 共享项目记忆、写入确认与版本回滚值得借鉴；桌面 Agent 团队形态过重，暂不引入 |
+| `baidu/Unlimited-SVG` | 候选 | 图片转可编辑 SVG，0.5B 激活参数；本地需 GPU，可先用 HuggingFace/ModelScope 在线 Demo |
+| `margelo/nitro-ui` | 不切换 | React/TS 写原生控件，与 Flutter 主线重叠，不因新项目换技术栈；其"新建项目自带 SDK 文档 Skill"做法可参考 |
 
 ## 何时重新评估
 
