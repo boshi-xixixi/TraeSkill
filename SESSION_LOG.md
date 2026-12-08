@@ -68,4 +68,5 @@
 
 **待办**
 
-- 2026-12-04 遗留的 44 处改动仍未提交（UIUXIntelligence 瘦身、00_Meta_InfoSources/11-15 层级、AGENTS.md、DECISIONS.md、sources.json、docs/），等待用户确认后单独提交
+- ~~2026-12-04 遗留的 44 处改动仍未提交~~ → 已在 1.5.0 单独补录提交（UIUXIntelligence 瘦身、00_Meta_InfoSources/11-15 层级、AGENTS.md、DECISIONS.md、sources.json、docs/）
+- `12_App_ASO_Launch`、`15_Creative_Media_Router` 四段目录名与校验脚本不符，待评估是否调整校验规则或改名

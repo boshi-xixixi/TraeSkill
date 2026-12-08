@@ -1,0 +1,116 @@
+{
+  "_comment": "第三方技能库清单。只记录来源与 commit，不把内容提交进本仓库。新设备按此文件拉取到 root 目录，再由 tools/link 脚本接入各 Agent。",
+  "version": 1,
+  "updated_at": "2026-12-04",
+  "root": "/Users/lishibo/Documents/SkillSources",
+  "sources": [
+    {
+      "name": "aso-skills",
+      "repo": "appeeky/aso-skills",
+      "ref": "main",
+      "commit": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+      "skill_root": "plugin/skills",
+      "skill_count": 40,
+      "used_by": ["12_App_ASO_Launch"]
+    },
+    {
+      "name": "android-skills",
+      "repo": "android/skills",
+      "ref": "main",
+      "commit": "7f7b21730a605d112ca9f79b6e40105ce7b670ee",
+      "skill_root": ".",
+      "skill_count": 42,
+      "used_by": ["12_Mobile_Native"]
+    },
+    {
+      "name": "expo-skills",
+      "repo": "expo/skills",
+      "ref": "main",
+      "commit": "1223b9b2e3e2081f6728369472601990515d9c58",
+      "skill_root": "plugins/expo/skills",
+      "skill_count": 25,
+      "used_by": ["12_Mobile_ReactNative"]
+    },
+    {
+      "name": "margelo-react-native-skills",
+      "repo": "margelo/react-native-skills",
+      "ref": "main",
+      "commit": "d774c5108c38ecf33dd9ecef5c55ee699ce268d0",
+      "skill_root": "skills",
+      "skill_count": 10,
+      "used_by": ["12_Mobile_ReactNative"]
+    },
+    {
+      "name": "swiftui-agent-skill",
+      "repo": "twostraws/swiftui-agent-skill",
+      "ref": "main",
+      "commit": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "skill_root": "swiftui-pro",
+      "skill_count": 1,
+      "used_by": ["12_Mobile_Native"]
+    },
+    {
+      "name": "swiftdata-agent-skill",
+      "repo": "twostraws/swiftdata-agent-skill",
+      "ref": "main",
+      "commit": "8051f177a0076e7fd45bdf4ee687b070ba58fdc6",
+      "skill_root": "swiftdata-pro",
+      "skill_count": 1,
+      "used_by": ["12_Mobile_Native"]
+    },
+    {
+      "name": "swift-concurrency-agent-skill",
+      "repo": "twostraws/swift-concurrency-agent-skill",
+      "ref": "main",
+      "commit": "bee3f69ba17142da148d3c5406f148ed62592b69",
+      "skill_root": "swift-concurrency-pro",
+      "skill_count": 1,
+      "used_by": ["12_Mobile_Native"]
+    },
+    {
+      "name": "swift-testing-agent-skill",
+      "repo": "twostraws/swift-testing-agent-skill",
+      "ref": "main",
+      "commit": "2d6bba14a3c8bf3694f218b92fffe617c41ae43e",
+      "skill_root": "swift-testing-pro",
+      "skill_count": 1,
+      "used_by": ["12_Mobile_Native"]
+    },
+    {
+      "name": "designer-skills",
+      "repo": "julianoczkowski/designer-skills",
+      "ref": "main",
+      "commit": "c259656c76d9758d7ead46b0d2f125cbe84f8665",
+      "skill_root": ".",
+      "skill_count": 8,
+      "used_by": ["13_UIUX_Router"]
+    },
+    {
+      "name": "accesslint-skills",
+      "repo": "accesslint/skills",
+      "ref": "main",
+      "commit": "87d9349f4220dd0051721ea69a793176af871fce",
+      "skill_root": "plugins/accesslint/skills",
+      "skill_count": 5,
+      "used_by": ["13_UIUX_Router"]
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "ref": "main",
+      "commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "skill_root": ".claude/skills",
+      "skill_count": 7,
+      "used_by": ["13_UIUX_Router"]
+    },
+    {
+      "name": "awesome-gamedev-agent-skills",
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "ref": "main",
+      "commit": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "skill_root": "skills",
+      "skill_count": 79,
+      "used_by": ["11_GameDev_Router"]
+    }
+  ]
+}

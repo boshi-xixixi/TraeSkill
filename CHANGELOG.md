@@ -14,6 +14,28 @@
 
 暂无。
 
+## [1.5.0] - 2026-12-08
+
+补录此前仅存于本地的技能与治理文档。**同步建议：想用新技能就同步**（新增目录，不影响已有技能）。
+
+### 新增
+
+- `00_Meta_InfoSources`：工具、资源、信息源查找入口
+- `11_GameDev_Router`：游戏开发总路由（按引擎与任务分发）
+- `12_App_ASO_Launch`、`12_Mobile_Native`、`12_Mobile_ReactNative`：应用上架、原生移动、React Native 路由
+- `13_UIUX_Router`：UI/UX 设计与评审总路由
+- `14_Info_Radar`：个人资讯雷达与晨报
+- `15_Creative_Media_Router`：视频、GIF、交互动效、视频拆解路由
+- 治理文档：`AGENTS.md`（给 AI 的仓库说明）、`DECISIONS.md`（决策记录与 watchlist）、`docs/operations.md`、`sources.json`（第三方技能来源与 commit 清单）
+
+### 变更
+
+- `02_Designer_UIUXIntelligence` 从 548K 本地数据改为指向 `ui-ux-pro-max` 外部资料库，正文瘦身到 4K。旧数据备份在 `~/.trae-cn/skills.bak-20261204`，不再从仓库读取
+
+### 已知问题
+
+- `12_App_ASO_Launch`、`15_Creative_Media_Router` 目录名为四段（`XX_Category_Sub_Name`），与校验脚本的三段命名规则不符；不影响加载，暂不改名以免破坏既有引用
+
 ## [1.4.0] - 2026-12-08
 
 新增 2 个自建技能。**同步建议：想用新技能就同步**（新增目录，不影响已有技能）。
