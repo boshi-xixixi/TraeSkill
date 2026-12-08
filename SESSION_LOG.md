@@ -84,9 +84,13 @@
 
 **当前状态**
 
-- 仓库技能 59 个；Captae App v0.5.0 与 MCP 接入状态见下方待办（安装结果以实际执行为准）
+- 仓库技能 59 个
+- Captae App v0.5.0 已安装到 `/Applications`，DMG SHA256 与官方一致，签名/公证通过
+- TRAE `mcp.json` 已注册 captae，MCP 握手成功，14 个工具可见，`library_categories` 只读调用成功
+- **事故已恢复**：`trae-cn --add-mcp` 把原 14 个 MCP 清空并重写格式，已从 `/tmp/mcp.json.bak-20261208` 恢复为 15 个（含 captae），原有 token/配置均保留；该 CLI 用法已写入 AGENTS.md 已知坑
 
 **待办**
 
-- 安装 Captae App 后在 TRAE 注册 `captae` MCP（命令 `/Applications/Captae.app/Contents/MacOS/captae mcp --stdio`），重启客户端验证工具出现
+- **重启 TRAE 客户端**后确认 captae 工具出现在当前会话（MCP 配置需重载）
 - 首次转写需在 App 内下载约 480MB 模型
+- 可把浏览器插件装上（用于带登录态的页面下载），非必需

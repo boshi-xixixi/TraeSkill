@@ -61,7 +61,8 @@ sources.json       第三方库清单（只记来源与 commit）
 
 ## 已知坑
 
-- GitHub 直连不稳：`codeload` 大文件易断，优先 `git clone --depth 1`
+- **`trae-cn --add-mcp` 在 3.4.30 会清空现有 MCP 配置**：它把 `~/Library/Application Support/Trae CN/User/mcp.json` 从 `mcpServers` 格式整体重写为只含新条目的 `servers` 格式。新增 MCP 前先备份该文件，用 Python 读取原 `mcpServers` 字典、追加条目后整体写回，不要用此 CLI
+- GitHub 直连不稳：`codeload` 大文件易断，优先 `git clone --depth 1`；Release 大文件可用 `curl -x socks5h://127.0.0.1:7897` 多连接分块下载，**断点续传后必须核对官方 SHA256**（追加写曾导致文件损坏）
 - 大仓库多次失败后不要死等，登记为可选并给出安装命令
 - 部分 RSS 源返回 HTML，使用前先 `curl | head -c 100` 验证
 - 旧 UI/UX 数据已删除，备份在 `~/.trae-cn/skills.bak-20261204`，不要恢复
